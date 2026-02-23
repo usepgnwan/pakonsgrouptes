@@ -6,6 +6,7 @@ https://pakonsgroup.usepgnwan.my.id/api/documentation
 git clone 
 composer i
 php artisan migrate
+php artisan l5-swagger:generate (generate collection doc swagger api)
 php artisan db:seed (untuk default user : test@example.com)
 http://127.0.0.1:8000/api/documentation (dokumentasi api)
 ```
