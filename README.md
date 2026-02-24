@@ -10,7 +10,8 @@ php artisan l5-swagger:generate (generate collection doc swagger api)
 php artisan db:seed (untuk default user : test@example.com)
 http://127.0.0.1:8000/api/documentation (dokumentasi api)
 ```
-3. Lampiran 
+3. Databse : Menggunakan postgress 
+4. Lampiran 
 - Login 
 <img width="1912" height="1072" alt="image" src="https://github.com/user-attachments/assets/11f34741-4c1e-4b0d-b24e-0889bf729c82" />
 - untuk mendapatkan profile masukan token disini 
